@@ -8,6 +8,13 @@ dist/
 # Local environment and tooling
 .venv/
 .pytest_cache/
+.idea/
+.env
+
+# Local planning document
+docs/PROJECT_PLAN.md
 
 # Local SQLite database
 *.db
+*.db-wal
+*.db-shm
